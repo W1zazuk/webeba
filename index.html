@@ -31,12 +31,21 @@
                 </div>
                 <div class="priceInputs">
                     <p>От</p>
-                    <input type="text" placeholder="От" value="0">
+                    <input type="text" placeholder="От" value="0" class="priceValue">
                     <p>До</p>
-                    <input type="text" placeholder="До" value="5000">
+                    <input type="text" placeholder="До" value="5000" class="priceValue">
                 </div>
             </div>
         </aside>
+
+        <main class="content">
+            <div class="searchBar">
+                <input type="text" placeholder="Поиск...">
+                <button class="searchButt">🔍</button>
+            </div>
+
+            <div class="productGrid" id="productGrid"></div>
+        </main>
     </div>
 
 </body>
